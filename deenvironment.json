@@ -1,0 +1,10 @@
+{
+  "name": "dianecloud",
+  "image": "mcr.microsoft.com/vscode/devcontainers/ubuntu:20.04",
+  "ports": [
+    {
+      "localPort": 3000,
+      "remotePort": 3000
+    }
+  ]
+}
